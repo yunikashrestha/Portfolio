@@ -1,0 +1,30 @@
+/* App.css - Portfolio Styles */
+
+/* Remove default scroll behavior from Lenis */
+html {
+  scroll-behavior: auto;
+}
+
+/* Main container */
+main {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Section spacing */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Ensure smooth transitions */
+* {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  section {
+    scroll-margin-top: 60px;
+  }
+}
